@@ -338,7 +338,7 @@ const start=location.hash.match(/^#s-(.+)$/);
 if(start&&document.querySelector('.star[data-star="'+start[1]+'"]')){story.open=true;light(start[1])}
 // Cuatro pasos en sentido antihorario: ↑ ← ↓ → en el teclado o un círculo con el dedo.
 // Niebla, el cántico en dorado, la constelación en rojo y de vuelta a la normalidad.
-const TRACK=''; // spotify:track:… de Dark Dream
+const TRACK='spotify:track:0xBD3vqW3QMdYqrwDpfgFR'; // Dark Dream, ending del donghua de Lord of the Mysteries
 const root=document.documentElement,rite=document.querySelector('#rite'),chant=rite.querySelector('.chant');
 let timers=[],song=null,spotify=null;
 if(TRACK){window.onSpotifyIframeApiReady=api=>{spotify=api};const js=document.createElement('script');js.src='https://open.spotify.com/embed/iframe-api/v1';js.async=true;document.head.append(js)}
